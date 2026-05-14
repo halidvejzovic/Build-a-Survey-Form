@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<h1 id="title">
+  freeCodeCamp Survey Form
+</h1>
+<p id="description">Thank you for taking the time to help us improv the platform</p>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="halid">
+<form id="survey-form">
+<label id="name-label">Name
+  <input id="name" type="text" placeholder="Enter your name" required>
+</label>
+<label id="email-label">Email
+  <input id="email" placeholder="Enter your Email" type="email" required>
+</label>
+<label id="number-label">Number
+  <input id="number" type="number" placeholder="Age" min="12" max="120">
+</label>
+<p class="halid1">Which option best describes your current role?</p>
+<select id="dropdown" required>
+  <option displae selected value>Select current role</option>
+  <option>Student</option>
+  <option>Full time job</option>
+  <option>Full time learner</option>
+  <option>Prefer not to say</option>
+  <option>Other</option>
+</select>
+
+  <p class="halid1">Would you recommend freeCodeCamp to a friend?</p>
+<label>
+  <input class="halid2" name="check" value="Definitely" type="radio">Definitely<br>
+
+  <input class="halid2" name="check" value="Maybe" type="radio">Maybe<br>
+  <input class="halid2" name="check" value="Not sure" type="radio">Not sure<br>
+  </label>
+  <p class="halid1">What is your favorite feature of freeCodeCamp?</p>
+<select id="dropdown" required>
+  <option displae selected value>Select an option</option>
+  <option>Challenges</option>
+  <option>Projects</option>
+  <option>Community</option>
+  <option>Open Source</option>
+</select>
+<p class="halid1">What would you like to see improved? (Check all that apply)</p>
+<label>
+  <input type="checkbox" class="halid2" value="Front-end Projects">Front-end Projects<br>
+</label>
+<label>
+  <input type="checkbox" class="halid2" value="Back-end Projects">Back-end Projects<br>
+</label>
+<label>
+  <input type="checkbox" class="halid2" value="Data Visualization">Data Visualization<br>
+</label>
+<label>
+  <input type="checkbox" class="halid2" value="Challenges">Challenges<br>
+</label>
+<label>
+ <input type="checkbox" class="halid2" value="Open Source Community">Open Source Community<br>
+</label>
+<label>
+   <input type="checkbox" class="halid2" value="Gitter help rooms">Gitter help rooms<br>
+</label>
+<label>
+   <input type="checkbox" class="halid2" value="Videos">Videos<br>
+</label>
+<label>
+   <input type="checkbox" class="halid2" value="City Meetups">City Meetups<br>
+</label>
+<label>
+   <input type="checkbox" class="halid2" value="Wiki">Wiki<br>
+</label>
+<label>
+   <input type="checkbox" class="halid2" value="Forum">Forum<br>
+</label>
+<label>
+   <input type="checkbox" class="halid2" value="Additional Courses">Additional Courses<br>
+</label>
+<label class="halid1">
+<p class="halid1">Any comments or suggestions?</p>
+<textarea placeholder="Enter your comment here..."></textarea>
+</label>
+<button id="submit">Submit</button>
+</div>
+</form>
+</body>
+</html>
